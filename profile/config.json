@@ -1,0 +1,164 @@
+{
+  "username": "fahrurozi",
+  "theme": "dark",
+  "name": "ZEE",
+  "role": "Full-stack and Web3 developer building fintech systems",
+  "location": "Yogyakarta, Indonesia",
+  "avatarCrop": {
+    "left": 490,
+    "top": 465,
+    "width": 790,
+    "height": 790
+  },
+  "about": [
+    {
+      "message": "Building QRIS payment backends at SPE Solution",
+      "date": "now"
+    },
+    {
+      "message": "Exploring smart contracts on Solana, Sui and EVM chains",
+      "date": "Mar 2026"
+    },
+    {
+      "message": "Won 2nd place at Base Indonesia Hackathon with Alphabit",
+      "date": "2026"
+    },
+    {
+      "message": "Started Software Engineering at Universitas Gadjah Mada",
+      "date": "2020"
+    }
+  ],
+  "stack": [
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Spring Boot",
+      "icon": "springboot"
+    },
+    {
+      "name": "Go",
+      "icon": "go"
+    },
+    {
+      "name": "Laravel",
+      "icon": "laravel"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "Solidity",
+      "icon": "solidity"
+    },
+    {
+      "name": "Kafka",
+      "icon": "apachekafka"
+    },
+    {
+      "name": "RabbitMQ",
+      "icon": "rabbitmq"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Linux",
+      "icon": "linux"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Alphabit",
+      "url": "https://github.com/Mancer-Esport-Jogja/mini-kit-alphabit",
+      "description": "Mini-app on Base that turns DeFi options into a gamified prediction game. 2nd place, Base Indonesia Hackathon.",
+      "language": "TypeScript",
+      "tags": [
+        "base",
+        "next.js",
+        "wagmi"
+      ]
+    },
+    {
+      "name": "AI-Privacy-Proxy",
+      "url": "https://github.com/fahrurozi/AI-Privacy-Proxy",
+      "description": "Self-hosted privacy proxy that strips personal data from prompts before they reach an LLM, then restores it in the stream.",
+      "language": "TypeScript",
+      "tags": [
+        "fastify",
+        "presidio",
+        "llm"
+      ]
+    },
+    {
+      "name": "Quiver",
+      "url": "https://github.com/fahrurozi/Quiver",
+      "description": "Copies Uniswap v3/v4 liquidity positions from target wallets, with a bilingual dashboard and a Telegram bot.",
+      "language": "JavaScript",
+      "tags": [
+        "uniswap",
+        "ethers",
+        "react"
+      ]
+    },
+    {
+      "name": "solana-crowdfunding",
+      "url": "https://github.com/fahrurozi/solana-crowdfunding",
+      "description": "Crowdfunding program on Solana: campaigns with a goal and deadline, creator withdrawals and contributor refunds.",
+      "language": "TypeScript",
+      "tags": [
+        "solana",
+        "anchor",
+        "rust"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/fahrurozi"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/m-fahru-rozi"
+    },
+    {
+      "label": "Website",
+      "icon": "website",
+      "url": "https://mfahrurozi.my.id/"
+    }
+  ],
+  "excludeRepos": [
+    "laravel-starter-project-with-permission-management",
+    "Sistem-Informasi-akademik"
+  ]
+}
